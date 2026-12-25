@@ -1,0 +1,14 @@
+{
+  "name": "finish-the-job-skill",
+  "description": "Working habits that fix common ways AI coding sessions go wrong.",
+  "owner": {
+    "name": "hazypak"
+  },
+  "plugins": [
+    {
+      "name": "finish-the-job",
+      "source": "./",
+      "description": "Working habits that fix common ways AI coding sessions go wrong."
+    }
+  ]
+}

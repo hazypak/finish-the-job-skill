@@ -1,0 +1,9 @@
+{
+  "name": "finish-the-job",
+  "description": "Working habits that fix common ways AI coding sessions go wrong.",
+  "version": "1.0.0",
+  "author": {
+    "name": "hazypak"
+  },
+  "license": "MIT"
+}
